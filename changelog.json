@@ -13,6 +13,16 @@
   "history_before_this_log": "Changes before 7 August 2026 are recorded in Appendix H of the assessment (change logs v2.1 through v2.14, in the full report and the PDF) and in the public repository history.",
   "entries": [
     {
+      "date": "2026-11-29",
+      "type": "correction",
+      "title": "Automated remediation corrects 2 recorded findings",
+      "site_version": "1.96",
+      "assessment_version": "3.29",
+      "commits": [],
+      "summary": "The remediation lane corrected 2 recorded findings; each correction was agreed by an independent OpenAI review. Findings corrected: Recommendation 31 overstates executive agreement to water-priority safeguards; The new desalination finding lacks its supporting section source route.",
+      "supersedes": "“*The executive has already conceded the principle: on”; “cabinet-level acknowledgement that DENR approval is a live gate conditioned on water. This precondition asks only that the condition”; \"A-05\",\"A-06\",\"A-08\"],"
+    },
+    {
       "date": "2026-11-28",
       "type": "correction",
       "title": "Automated remediation corrects 1 recorded finding",
