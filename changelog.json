@@ -14,6 +14,16 @@
   "entries": [
     {
       "date": "2026-12-01",
+      "type": "correction",
+      "title": "Automated remediation corrects 3 recorded findings",
+      "site_version": "1.99",
+      "assessment_version": "3.32",
+      "commits": [],
+      "summary": "The remediation lane corrected 3 recorded findings; each correction was agreed by an independent OpenAI review; corrections that change a confidence level, scenario weight, claim verdict, precondition or risk rating were also agreed by a separate Claude review. Findings corrected: Corrected bill claims lack their primary source routes; Ultrapure-water conversion and purification losses disagree; November 2026 signing-target wording (signing-target-november).",
+      "supersedes": "“delivered, losing 20–25% in purification and consuming”; loses 20–25% of raw input.; margin:0\">Philippine"
+    },
+    {
+      "date": "2026-12-01",
       "type": "addition",
       "title": "The Capas mayor says the municipality has filed a mandamus petition against BCDA over its request for a public consultation, without seeking a restraining order",
       "site_version": "1.98",
