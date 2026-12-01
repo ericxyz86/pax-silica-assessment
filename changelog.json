@@ -13,6 +13,15 @@
   "history_before_this_log": "Changes before 7 August 2026 are recorded in Appendix H of the assessment (change logs v2.1 through v2.14, in the full report and the PDF) and in the public repository history.",
   "entries": [
     {
+      "date": "2026-12-01",
+      "type": "addition",
+      "title": "The Capas mayor says the municipality has filed a mandamus petition against BCDA over its request for a public consultation, without seeking a restraining order",
+      "site_version": "1.98",
+      "assessment_version": "3.31",
+      "commits": [],
+      "summary": "In an interview on Bilyonaryo News Channel’s Business 360°, posted on 30 November 2026, Capas Mayor Roseller Rodriguez said that about two weeks earlier the municipality had been “compelled to file a mandamus case against BCDA considering that they are not accommodating our request for public consultation”, and that it had not asked for a restraining order in that petition. He said BCDA had earlier replied that it could not accommodate Capas’s consultation request because a final development program was not yet available at that time, and that the municipality is not against development or Pax Silica but cannot yet take a formal position accepting or rejecting the project. This is the mayor’s account of an asserted municipal filing: no court, docket number, filing date, pleading or BCDA response was located in the public sources checked, and the article and the interview are one underlying account. His statement that no consultation has been held is recorded as his characterisation, beside BCDA’s 19 August provincial consultation, which local reporting says he attended; the report does not decide whether that meeting met the Local Government Code. Added to the environmental and social section, the timeline and the stakeholder section, with a clause on the stakeholder map’s Tarlac LGUs row (its plotted position unchanged) and a register entry (T3-236); in the full report, §15.2.4, a §7 row, the §17 Tarlac LGUs row and a dated note on Recommendation 11. No Key Judgment, confidence level, scenario weight, precondition, red line, claim-checker verdict or the Disputed displacement status moves."
+    },
+    {
       "date": "2026-11-30",
       "type": "correction",
       "title": "Automated remediation corrects 1 recorded finding",
