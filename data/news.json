@@ -2,6 +2,13 @@
   "note": "Items appear here only after verification against primary sources (the adversarial gate). Newest first. The generator renders at most 10 in a carousel.",
   "items": [
     {
+      "title": "US to treat Philippine law ‘sacrosanct’ in Pax Silica plan",
+      "source": "Manila Standard",
+      "date": "2026-12-01",
+      "url": "https://manilastandard.net/business/314825495/us-to-treat-philippine-law-sacrosanct-in-pax-silica-plan.html",
+      "image": ""
+    },
+    {
       "title": "Capas takes BCDA to court over Pax Silica: All we want is to be heard",
       "source": "Bilyonaryo News Channel",
       "date": "2026-11-30",
@@ -62,13 +69,6 @@
       "source": "Philippine News Agency",
       "date": "2026-11-20",
       "url": "https://pna.gov.ph/article/marcos-no-data-centers-in-planned-pax-silica-devt-site",
-      "image": ""
-    },
-    {
-      "title": "Pax Silica hub to go through Congress — Amb. Romualdez",
-      "source": "Daily Tribune",
-      "date": "2026-11-20",
-      "url": "https://tribune.net.ph/2026/11/20/pax-silica-hub-to-go-through-congress-amb-romualdez",
       "image": ""
     }
   ]
