@@ -14,6 +14,16 @@
   "entries": [
     {
       "date": "2026-12-02",
+      "type": "correction",
+      "title": "Automated remediation corrects 3 recorded findings",
+      "site_version": "2.01",
+      "assessment_version": "3.34",
+      "commits": [],
+      "summary": "The remediation lane corrected 3 recorded findings; each correction was agreed by an independent OpenAI review. Findings corrected: Generation investment outside the headline range becomes an established public cost; A PCO-authored official release is classified as journalism; The over-130,000-jobs provenance row labels its only source as journalism.",
+      "supersedes": "an uncounted public or consumer cost."
+    },
+    {
+      "date": "2026-12-02",
       "type": "addition",
       "title": "Under Secretary Helberg says the two governments are still working through the terms of the Philippine zone and that the Philippines decides what gets built there; he sets no date",
       "site_version": "2.00",
