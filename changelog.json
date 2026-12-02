@@ -13,6 +13,15 @@
   "history_before_this_log": "Changes before 7 August 2026 are recorded in Appendix H of the assessment (change logs v2.1 through v2.14, in the full report and the PDF) and in the public repository history.",
   "entries": [
     {
+      "date": "2026-12-02",
+      "type": "addition",
+      "title": "Under Secretary Helberg says the two governments are still working through the terms of the Philippine zone and that the Philippines decides what gets built there; he sets no date",
+      "site_version": "2.00",
+      "assessment_version": "3.33",
+      "commits": [],
+      "summary": "In the State Department’s transcript of an on-the-record press briefing on 1 December 2026, Under Secretary for Economic Affairs Jacob Helberg said the United States was “working closely with our Filipino counterparts toward an end state that treats Filipino law as sacrosanct while providing the confidence and predictability private sector investors need to commit for the long term”, that “We have every confidence that we can achieve this shared objective in short order”, and that “Ultimately, the Philippines decides what gets built in New Clark City … We’re still working through the terms, and I have no update to share with you today.” He repeated BCDA’s July figure of about 30 interested companies, named none, and did not say whether special laws or regulations existed or were proposed to ensure the zone’s viability. Asked for the timeline of signing, he answered on Declaration membership (26 including the United States) and announced no new signatory or signing. He also said the five working groups have six months “to bring back something industry can use”, with chairs and co-chairs to be assigned to partner countries. This is a US official’s statement of an objective, not a term or a date: “in short order” sets no signing date, a slip beyond 2026 is not established, and no Key Judgment, scenario weight, claim verdict or precondition moves. Added to the timeline, the global-structure section, the scenario section’s timing watch and the stakeholder map’s United States note (position unchanged), with the transcript in the source register (T1-94). The page’s version number moves from 1.99 to 2.00 in sequence; nothing else changes with it."
+    },
+    {
       "date": "2026-12-01",
       "type": "correction",
       "title": "Automated remediation corrects 3 recorded findings",
