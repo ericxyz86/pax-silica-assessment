@@ -13,6 +13,15 @@
   "history_before_this_log": "Changes before 7 August 2026 are recorded in Appendix H of the assessment (change logs v2.1 through v2.14, in the full report and the PDF) and in the public repository history.",
   "entries": [
     {
+      "date": "2026-12-03",
+      "type": "addition",
+      "title": "Respondents arrested at Sucat file counter-affidavits seeking dismissal of the complaints still under preliminary investigation; the timeline now lists grave coercion among those complaints",
+      "site_version": "2.02",
+      "assessment_version": "3.35",
+      "commits": [],
+      "summary": "The National Union of Peoples’ Lawyers, counsel for most of the respondents arrested at Sucat, Muntinlupa, on 15 November, says 227 of them filed a joint counter-affidavit on 25 November refuting the complaints still under preliminary investigation (violation of Batas Pambansa Blg. 880, serious disobedience and grave coercion); Manila Bulletin reports that the remaining respondents, among them minors and journalists, filed counter-affidavits on 2 December seeking dismissal of the complaints against them. NUPL describes the Article 151 allegation as serious disobedience; the news reports describe resistance and disobedience. The timeline’s 18 November paragraph had listed the complaints set for further preliminary investigation as the Daily Tribune reported them, without grave coercion; Rappler and The Philippine Star, reporting the same resolution, include it, and the paragraph now says so. These filings are respondents’ submissions, not a disposition of the complaints. No subsequent resolution of those complaints was located in the sources checked as of 3 December 2026, and the entry establishes neither commission of an offence nor a prosecutorial finding sufficient to proceed, a court filing or the lawfulness of the arrests. The reported 2 December filings have not been independently corroborated, and the paper’s 26 November date for the earlier filings differs from NUPL’s 25 November; the discrepancy remains unresolved. No Key Judgment, confidence level, scenario weight, precondition, red line or claim-checker verdict moves. Added to the timeline, with four register entries (T3-237 to T3-240)."
+    },
+    {
       "date": "2026-12-02",
       "type": "correction",
       "title": "Automated remediation corrects 3 recorded findings",
