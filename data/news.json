@@ -2,6 +2,13 @@
   "note": "Items appear here only after verification against primary sources (the adversarial gate). Newest first. The generator renders at most 10 in a carousel.",
   "items": [
     {
+      "title": "Muntinlupa anti-Pax Silica protesters seek dismissal of remaining charges",
+      "source": "Manila Bulletin",
+      "date": "2026-12-02",
+      "url": "https://mb.com.ph/2026/12/02/muntinlupa-anti-pax-silica-protesters-seek-dismissal-of-remaining-charges",
+      "image": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/02/150635.webp"
+    },
+    {
       "title": "US to treat Philippine law ‘sacrosanct’ in Pax Silica plan",
       "source": "Manila Standard",
       "date": "2026-12-01",
@@ -63,13 +70,6 @@
       "date": "2026-11-21",
       "url": "https://www.philstar.com/nation/2026/11/21/2571697/groups-condemn-alleged-harassment-ayta-leader-over-anti-pax-silica-protest",
       "image": "https://media.philstar.com/photos/2026/11/21/tiyong-nilo_2026-11-21_17-47-43.jpg"
-    },
-    {
-      "title": "Marcos: No data centers in planned Pax Silica dev't site",
-      "source": "Philippine News Agency",
-      "date": "2026-11-20",
-      "url": "https://pna.gov.ph/article/marcos-no-data-centers-in-planned-pax-silica-devt-site",
-      "image": ""
     }
   ]
 }
