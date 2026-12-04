@@ -13,6 +13,15 @@
   "history_before_this_log": "Changes before 7 August 2026 are recorded in Appendix H of the assessment (change logs v2.1 through v2.14, in the full report and the PDF) and in the public repository history.",
   "entries": [
     {
+      "date": "2026-12-04",
+      "type": "addition",
+      "title": "A Social Weather Stations survey with questions on Pax Silica is added, and a five-year US–Philippine economic agreement is recorded as context",
+      "site_version": "2.04",
+      "assessment_version": "3.37",
+      "commits": [],
+      "summary": "Social Weather Stations released the Pax Silica items of its September 2026 national survey (1,500 interviews, 21–27 September; non-commissioned). 22% of adults said they had previously known of the planned hub; 78% learned of it during the interview. After a statement card, 62% chose a statement that Pax Silica will bring more harm than benefit; 26% supported implementation, 41% did not and 33% were undecided; views of the government’s preparedness to monitor implementation divided evenly in SWS’s rounded shares. The public-conversation section records it with its limits: the harm item is a forced choice with a reason attached to each statement, and the Filipino harm wording says “may cause” where SWS’s English translation says “will cause”; most respondents reported no prior awareness of the hub; the card gives fourteen member countries against this assessment’s 25 Declaration signatories during fieldwork, including the EU, its signing-date difference may reflect time zones, and its omission of the Declaration’s non-binding status does not establish a contradiction; and direct comparison with other national surveys’ percentages is not warranted. Separately, the US Embassy announced on 3 December a five-year Economic Prosperity and Resilience Strategic Objective Agreement, with an initial US commitment of over $126 million for the Luzon Economic Corridor and other priority locations. The Embassy’s release and the Philippine News Agency’s report do not mention Pax Silica or name an allocation to New Clark City or the proposed zone, the release gives no signing date, and the agreement text was not located. It is recorded beside the MCC energy threshold grant, and the inventory of signed instruments now reads “reported signed instruments and enacted measures”, because this agreement’s legal character is unassessed. No Key Judgment, confidence level, scenario weight, precondition, red line, claim-checker verdict or readiness finding moves."
+    },
+    {
       "date": "2026-12-03",
       "type": "correction",
       "title": "Automated remediation corrects 1 recorded finding",
