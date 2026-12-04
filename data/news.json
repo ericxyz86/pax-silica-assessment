@@ -2,6 +2,13 @@
   "note": "Items appear here only after verification against primary sources (the adversarial gate). Newest first. The generator renders at most 10 in a carousel.",
   "items": [
     {
+      "title": "SWS: Most Filipinos expect Pax Silica to bring more harm",
+      "source": "BusinessWorld",
+      "date": "2026-12-03",
+      "url": "https://bworldonline.com/the-nation/2026/12/03/798614/sws-most-filipinos-expect-pax-silica-to-bring-more-harm",
+      "image": ""
+    },
+    {
       "title": "Muntinlupa anti-Pax Silica protesters seek dismissal of remaining charges",
       "source": "Manila Bulletin",
       "date": "2026-12-02",
@@ -63,13 +70,6 @@
       "date": "2026-11-22",
       "url": "https://www.manilatimes.net/2026/11/22/news/pax-silica-deal-far-from-done-gatchalian-says/2475583",
       "image": ""
-    },
-    {
-      "title": "Groups condemn alleged harassment of Ayta leader over anti-Pax Silica protest",
-      "source": "The Philippine Star",
-      "date": "2026-11-21",
-      "url": "https://www.philstar.com/nation/2026/11/21/2571697/groups-condemn-alleged-harassment-ayta-leader-over-anti-pax-silica-protest",
-      "image": "https://media.philstar.com/photos/2026/11/21/tiyong-nilo_2026-11-21_17-47-43.jpg"
     }
   ]
 }
