@@ -13,6 +13,16 @@
   "history_before_this_log": "Changes before 7 August 2026 are recorded in Appendix H of the assessment (change logs v2.1 through v2.14, in the full report and the PDF) and in the public repository history.",
   "entries": [
     {
+      "date": "2026-12-05",
+      "type": "correction",
+      "title": "The US–Philippine economic agreement’s 25 September signing date now rests on DEPDev’s own statement",
+      "site_version": "2.06",
+      "assessment_version": "3.39",
+      "commits": [],
+      "summary": "v3.37 recorded the 25 September 2026 signing date of the five-year Economic Prosperity and Resilience Strategic Objective Agreement only from a DEPDev-credited photo caption in Manila Standard, as unconfirmed; the US Embassy’s release gives no date. The Department of Economy, Planning, and Development’s own statement of 3 December says the agreement was “signed on September 25, 2026” and “will be implemented until September 2031”. The timeline row now reads “announced; signed 25 Sep 2026 according to DEPDev”, and the inventory and source register are updated. The date is unchanged; its source is corrected. DEPDev’s post text does not mention Pax Silica, New Clark City or the proposed zone, or name an allocation to them, and the agreement text was not located. No Key Judgment, confidence level, scenario weight, precondition, red line, claim-checker verdict or readiness finding moves.",
+      "supersedes": "“a photo caption in Manila Standard, credited to DEPDev, says the agreement was signed on 25 September 2026, a date not confirmed from a primary source”; “says Secretary Balisacan signed the agreement with Ambassador Lipton on 25 September 2026; not confirmed from a primary source”; “a five-year US–Philippine Economic Prosperity and Resilience Strategic Objective Agreement reported on 3 December 2026 as having been signed”"
+    },
+    {
       "date": "2026-12-04",
       "type": "correction",
       "title": "Automated remediation corrects 1 recorded finding",
