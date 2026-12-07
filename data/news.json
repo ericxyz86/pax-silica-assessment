@@ -2,6 +2,13 @@
   "note": "Items appear here only after verification against primary sources (the adversarial gate). Newest first. The generator renders at most 10 in a carousel.",
   "items": [
     {
+      "title": "Cyclists raise concerns over Pax Silica’s potential impact on communities, environment",
+      "source": "Manila Bulletin",
+      "date": "2026-12-06",
+      "url": "https://mb.com.ph/2026/12/06/cyclists-raise-concerns-over-pax-silicas-potential-impact-on-communities-environment",
+      "image": ""
+    },
+    {
       "title": "The humans Pax Silica could displace: Inside Sapang Kawayan",
       "source": "Rappler",
       "date": "2026-12-04",
@@ -63,13 +70,6 @@
       "date": "2026-11-24",
       "url": "https://www.manilatimes.net/2026/11/24/news/palace-pax-silica-wont-host-data-centers-despite-house-bill-provision/2476834",
       "image": "https://manilatimes.net/manilatimes/uploads/images/2026/11/24/1322502.jpg"
-    },
-    {
-      "title": "Palace seeks verification of Aeta thumbprints on Pax Silica documents",
-      "source": "GMA News",
-      "date": "2026-11-22",
-      "url": "https://www.gmanetwork.com/news/topstories/regions/1010426/palace-seeks-verification-of-aeta-thumbprints-on-pax-silica-documents/story/",
-      "image": "https://images.gmanews.tv/webpics/2026/11/Screenshot_2026-11-22_195353_2026_11_22_19_54_43.jpg"
     }
   ]
 }
