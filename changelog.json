@@ -14,6 +14,16 @@
   "entries": [
     {
       "date": "2026-12-08",
+      "type": "correction",
+      "title": "Automated remediation corrects 1 recorded finding",
+      "site_version": "2.09",
+      "assessment_version": "3.42",
+      "commits": [],
+      "summary": "The remediation lane corrected 1 recorded finding; each correction was agreed by an independent OpenAI review. Findings corrected: The Intel comparator does not establish the claimed determining cause of industrial success.",
+      "supersedes": "“**The variable that determines whether this time differs is not the size of the announcement but whether binding”; written into the contract.**; “The variable that determines whether this time differs is not the size of the announcement but whether binding”; written into the contract."
+    },
+    {
+      "date": "2026-12-08",
       "type": "update",
       "title": "BCDA’s new president says there is no movement on Pax Silica and no solid investor commitment; the statement is recorded in tension with earlier accounts of a draft agreement",
       "site_version": "2.08",
