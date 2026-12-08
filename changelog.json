@@ -13,6 +13,15 @@
   "history_before_this_log": "Changes before 7 August 2026 are recorded in Appendix H of the assessment (change logs v2.1 through v2.14, in the full report and the PDF) and in the public repository history.",
   "entries": [
     {
+      "date": "2026-12-08",
+      "type": "update",
+      "title": "BCDA’s new president says there is no movement on Pax Silica and no solid investor commitment; the statement is recorded in tension with earlier accounts of a draft agreement",
+      "site_version": "2.08",
+      "assessment_version": "3.41",
+      "commits": [],
+      "summary": "In a press statement of 7 December 2026, BCDA’s president and CEO, Ariel F. Nepomuceno, said: “As of today, there’s no movement or development on Pax Silica. In fact, we have not even discussed any specific Pax Silica agreement with the United States or any other state for that matter. No solid Letter of Intent, or expression of solid interest or official commitments from supposed investors or locators have been received.” Quotation typography and whitespace are normalized. He pledged legal compliance, genuine public consultations, protection of affected communities and full respect for sovereignty and the Constitution. The statement supports this assessment’s finding that no binding investor commitment has been disclosed and is consistent with the project’s pre-decisional status; it does not expressly address whether a zone framework has been signed. Its “not even discussed any specific Pax Silica agreement” is in tension with BCDA’s April proposal letter, the October account of a framework submitted to Malacañang, the Palace’s 4 November relay that a US response to the draft was awaited, the reported 11 November House briefing and Under Secretary Helberg’s 1 December remarks. The tension is recorded, not resolved: the earlier records stand at their existing strength, and the accounts of a later draft remain accounts. The statement denies solid letters of intent and expressions of solid interest without expressly withdrawing or reconciling BCDA’s July count of about 30 interested companies. It sets no date and adds a negative timing signal for a signing before 31 December 2026; a slip beyond 2026 is not established. Separately, PEZA’s own Director General profile states that Joshua M. Bingcang took his oath on 23 November 2026, replacing the stakeholder map’s note that no such record had been located. No Key Judgment, confidence level, scenario weight, precondition, red line, claim-checker verdict or stakeholder position moves. Added to the timeline, the scenario section’s timing watch, the stakeholder map, two claim-checker notes and the register (T1-98, T1-99)."
+    },
+    {
       "date": "2026-12-06",
       "type": "correction",
       "title": "Automated remediation corrects 3 recorded findings",
