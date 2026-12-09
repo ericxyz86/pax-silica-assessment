@@ -13,6 +13,15 @@
   "history_before_this_log": "Changes before 7 August 2026 are recorded in Appendix H of the assessment (change logs v2.1 through v2.14, in the full report and the PDF) and in the public repository history.",
   "entries": [
     {
+      "date": "2026-12-09",
+      "type": "update",
+      "title": "Press-freedom organisations report journalists among those detained at the 15 November protest; a first House hearing on the Pax Silica bill is reported for 15 December",
+      "site_version": "2.10",
+      "assessment_version": "3.43",
+      "commits": [],
+      "summary": "Reporters Without Borders (RSF), in a report published on 8 December 2026, says: “At least 14 other journalists were detained by law enforcement officers on 15 November, mainly in the Manila area, while covering the Lakbayan protest against Donald Trump's visit and the proposed international Pax Silica coalition.” The International Federation of Journalists, with its Philippine affiliate the NUJP, said on 19 November that police “arrested at least 20 journalists and harassed at least 22 more” in connection with the protest and “detained at least 18 journalists on the outskirts of Metro Manila as they travelled to the protest site”. The counts are floors, described differently, and are not reconciled; neither source names the journalists, establishes where each was detained, or establishes that the detentions were because of their journalism. Separately, Bilyonaryo News Channel (25 November) reported a co-author of House Bill 11758, Rep. Rolando Valeriano, saying the bill’s first public hearing is set for 15 December, and Newsko (30 November) reported the same date. No committee notice was located, so the date is a reported announcement, not a verified schedule. No Key Judgment, confidence level, scenario weight, precondition, red line, claim-checker verdict or stakeholder position moves. Added to the timeline, the definitions section and the register (T3-248 to T3-252)."
+    },
+    {
       "date": "2026-12-08",
       "type": "correction",
       "title": "Automated remediation corrects 1 recorded finding",
