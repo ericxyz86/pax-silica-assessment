@@ -1,0 +1,2012 @@
+{
+  "asOfDate": "2026-12-09",
+  "basis": {
+    "cutoverDate": "2026-08-07",
+    "note": "Counted from a near-complete collection with reposts excluded; earlier figures use a different collection basis. Neither counts nor shares are like-for-like measures across that change."
+  },
+  "frames": {
+    "economic": {
+      "count": 41273,
+      "share": 0.327623
+    },
+    "environmental": {
+      "count": 18275,
+      "share": 0.145066
+    },
+    "ethical": {
+      "count": 1847,
+      "share": 0.014661
+    },
+    "geopolitical": {
+      "count": 42367,
+      "share": 0.336307
+    },
+    "moral": {
+      "count": 6646,
+      "share": 0.052756
+    },
+    "other": {
+      "count": 54081,
+      "share": 0.429293
+    },
+    "religious": {
+      "count": 91,
+      "share": 0.000722
+    },
+    "rights_based": {
+      "count": 14907,
+      "share": 0.118331
+    },
+    "security": {
+      "count": 8378,
+      "share": 0.066504
+    }
+  },
+  "generatedAt": "2026-12-09T23:42:16.091Z",
+  "methodology": {
+    "languages": [
+      "en",
+      "tl"
+    ],
+    "location": "worldwide",
+    "note": "Every post in the window was labelled by software; none was reviewed by a person. Topic shares are multi-label and can sum past 100%.",
+    "query": "(\"pax silica\" OR hashtags:paxsilica) NOT engagementType:RETWEET",
+    "repostsExcluded": true
+  },
+  "platformMix": {
+    "blog": {
+      "count": 571,
+      "share": 0.004273
+    },
+    "blogs": {
+      "count": 184,
+      "share": 0.001377
+    },
+    "bluesky": {
+      "count": 1585,
+      "share": 0.011861
+    },
+    "facebook": {
+      "count": 72675,
+      "share": 0.543832
+    },
+    "forum": {
+      "count": 349,
+      "share": 0.0026119999999999997
+    },
+    "instagram": {
+      "count": 781,
+      "share": 0.005844
+    },
+    "news": {
+      "count": 17008,
+      "share": 0.127272
+    },
+    "reddit": {
+      "count": 18547,
+      "share": 0.138788
+    },
+    "review": {
+      "count": 29,
+      "share": 0.000217
+    },
+    "tumblr": {
+      "count": 305,
+      "share": 0.002282
+    },
+    "x": {
+      "count": 15738,
+      "share": 0.117769
+    },
+    "youtube": {
+      "count": 5863,
+      "share": 0.043873
+    }
+  },
+  "schemaVersion": "pax-social-public-v2",
+  "segmentTotals": {
+    "platformMix": {
+      "blog": {
+        "count": 567,
+        "share": 0.004425
+      },
+      "blogs": {
+        "count": 184,
+        "share": 0.001436
+      },
+      "bluesky": {
+        "count": 1565,
+        "share": 0.012213
+      },
+      "facebook": {
+        "count": 68455,
+        "share": 0.5342
+      },
+      "forum": {
+        "count": 328,
+        "share": 0.002559
+      },
+      "instagram": {
+        "count": 744,
+        "share": 0.005806
+      },
+      "news": {
+        "count": 16756,
+        "share": 0.130758
+      },
+      "reddit": {
+        "count": 18398,
+        "share": 0.143572
+      },
+      "review": {
+        "count": 28,
+        "share": 0.000219
+      },
+      "tumblr": {
+        "count": 303,
+        "share": 0.002365
+      },
+      "x": {
+        "count": 15284,
+        "share": 0.119271
+      },
+      "youtube": {
+        "count": 5533,
+        "share": 0.043178
+      }
+    },
+    "sentiment": {
+      "mixed": {
+        "count": 1610,
+        "share": 0.013324
+      },
+      "negative": {
+        "count": 52999,
+        "share": 0.438592
+      },
+      "neutral": {
+        "count": 33933,
+        "share": 0.280812
+      },
+      "positive": {
+        "count": 30853,
+        "share": 0.255323
+      },
+      "unclear": {
+        "count": 1444,
+        "share": 0.01195
+      }
+    },
+    "stakeholderTypes": {
+      "business": {
+        "count": 1082,
+        "share": 0.008954
+      },
+      "civil_society": {
+        "count": 8013,
+        "share": 0.066311
+      },
+      "faith_based_org": {
+        "count": 287,
+        "share": 0.002375
+      },
+      "government": {
+        "count": 5147,
+        "share": 0.042594
+      },
+      "individual": {
+        "count": 88815,
+        "share": 0.734986
+      },
+      "media": {
+        "count": 17408,
+        "share": 0.144059
+      },
+      "unknown": {
+        "count": 87,
+        "share": 0.00072
+      }
+    },
+    "topicSentiment": {
+      "ai_infrastructure": {
+        "mixed": 189,
+        "negative": 3594,
+        "neutral": 7935,
+        "positive": 3825,
+        "unclear": 37
+      },
+      "energy": {
+        "mixed": 159,
+        "negative": 1997,
+        "neutral": 1655,
+        "positive": 1340,
+        "unclear": 20
+      },
+      "environment": {
+        "mixed": 611,
+        "negative": 15926,
+        "neutral": 2143,
+        "positive": 1931,
+        "unclear": 38
+      },
+      "foreign_policy": {
+        "mixed": 102,
+        "negative": 4920,
+        "neutral": 8788,
+        "positive": 3247,
+        "unclear": 106
+      },
+      "governance": {
+        "mixed": 696,
+        "negative": 17961,
+        "neutral": 11677,
+        "positive": 5421,
+        "unclear": 346
+      },
+      "implementation": {
+        "mixed": 105,
+        "negative": 896,
+        "neutral": 1980,
+        "positive": 484,
+        "unclear": 25
+      },
+      "indigenous_rights": {
+        "mixed": 379,
+        "negative": 10448,
+        "neutral": 1547,
+        "positive": 854,
+        "unclear": 35
+      },
+      "investment": {
+        "mixed": 412,
+        "negative": 2178,
+        "neutral": 5699,
+        "positive": 11816,
+        "unclear": 77
+      },
+      "jobs": {
+        "mixed": 432,
+        "negative": 2170,
+        "neutral": 1198,
+        "positive": 5318,
+        "unclear": 23
+      },
+      "other": {
+        "mixed": 269,
+        "negative": 17082,
+        "neutral": 9034,
+        "positive": 8518,
+        "unclear": 904
+      },
+      "security": {
+        "mixed": 122,
+        "negative": 6007,
+        "neutral": 5949,
+        "positive": 3871,
+        "unclear": 70
+      },
+      "semiconductors": {
+        "mixed": 268,
+        "negative": 1738,
+        "neutral": 8078,
+        "positive": 8480,
+        "unclear": 27
+      },
+      "sovereignty": {
+        "mixed": 187,
+        "negative": 12345,
+        "neutral": 1860,
+        "positive": 2935,
+        "unclear": 49
+      },
+      "trade": {
+        "mixed": 115,
+        "negative": 1798,
+        "neutral": 4623,
+        "positive": 4433,
+        "unclear": 25
+      },
+      "water": {
+        "mixed": 239,
+        "negative": 5940,
+        "neutral": 1583,
+        "positive": 1363,
+        "unclear": 16
+      }
+    },
+    "topicShares": {
+      "ai_infrastructure": {
+        "count": 15580,
+        "share": 0.128932
+      },
+      "energy": {
+        "count": 5171,
+        "share": 0.042792
+      },
+      "environment": {
+        "count": 20649,
+        "share": 0.17088
+      },
+      "foreign_policy": {
+        "count": 17163,
+        "share": 0.142032
+      },
+      "governance": {
+        "count": 36101,
+        "share": 0.298753
+      },
+      "implementation": {
+        "count": 3490,
+        "share": 0.028881
+      },
+      "indigenous_rights": {
+        "count": 13263,
+        "share": 0.109758
+      },
+      "investment": {
+        "count": 20182,
+        "share": 0.167016
+      },
+      "jobs": {
+        "count": 9141,
+        "share": 0.075646
+      },
+      "other": {
+        "count": 35807,
+        "share": 0.29632
+      },
+      "security": {
+        "count": 16019,
+        "share": 0.132565
+      },
+      "semiconductors": {
+        "count": 18591,
+        "share": 0.153849
+      },
+      "sovereignty": {
+        "count": 17376,
+        "share": 0.143795
+      },
+      "trade": {
+        "count": 10994,
+        "share": 0.090981
+      },
+      "water": {
+        "count": 9141,
+        "share": 0.075646
+      }
+    },
+    "window": {
+      "end": "2026-12-09",
+      "start": "2026-08-07"
+    }
+  },
+  "sentiment": {
+    "mixed": {
+      "count": 1689,
+      "share": 0.013407
+    },
+    "negative": {
+      "count": 55825,
+      "share": 0.443136
+    },
+    "neutral": {
+      "count": 35019,
+      "share": 0.277979
+    },
+    "positive": {
+      "count": 31952,
+      "share": 0.253634
+    },
+    "unclear": {
+      "count": 1492,
+      "share": 0.011843
+    }
+  },
+  "series": {
+    "daily": [
+      [
+        "2026-08-07",
+        2706,
+        1389,
+        487,
+        587,
+        51,
+        29
+      ],
+      [
+        "2026-08-08",
+        1249,
+        511,
+        222,
+        421,
+        9,
+        6
+      ],
+      [
+        "2026-08-09",
+        916,
+        401,
+        229,
+        191,
+        14,
+        2
+      ],
+      [
+        "2026-08-10",
+        2086,
+        825,
+        523,
+        660,
+        27,
+        9
+      ],
+      [
+        "2026-08-11",
+        1642,
+        641,
+        311,
+        433,
+        32,
+        16
+      ],
+      [
+        "2026-08-12",
+        808,
+        318,
+        239,
+        181,
+        11,
+        12
+      ],
+      [
+        "2026-08-13",
+        1525,
+        684,
+        238,
+        522,
+        28,
+        10
+      ],
+      [
+        "2026-08-14",
+        2232,
+        973,
+        537,
+        615,
+        64,
+        8
+      ],
+      [
+        "2026-08-15",
+        1214,
+        485,
+        327,
+        319,
+        23,
+        9
+      ],
+      [
+        "2026-08-16",
+        1079,
+        480,
+        311,
+        238,
+        33,
+        1
+      ],
+      [
+        "2026-08-17",
+        1077,
+        522,
+        295,
+        203,
+        20,
+        8
+      ],
+      [
+        "2026-08-18",
+        449,
+        179,
+        152,
+        90,
+        4,
+        6
+      ],
+      [
+        "2026-08-19",
+        677,
+        302,
+        130,
+        177,
+        11,
+        4
+      ],
+      [
+        "2026-08-20",
+        272,
+        120,
+        64,
+        70,
+        4,
+        0
+      ],
+      [
+        "2026-08-21",
+        342,
+        140,
+        76,
+        95,
+        13,
+        3
+      ],
+      [
+        "2026-08-22",
+        155,
+        60,
+        54,
+        27,
+        2,
+        1
+      ],
+      [
+        "2026-08-23",
+        807,
+        298,
+        175,
+        239,
+        35,
+        44
+      ],
+      [
+        "2026-08-24",
+        363,
+        110,
+        121,
+        104,
+        7,
+        9
+      ],
+      [
+        "2026-08-25",
+        451,
+        149,
+        101,
+        174,
+        9,
+        0
+      ],
+      [
+        "2026-08-26",
+        295,
+        111,
+        93,
+        67,
+        2,
+        4
+      ],
+      [
+        "2026-08-27",
+        401,
+        168,
+        97,
+        111,
+        3,
+        11
+      ],
+      [
+        "2026-08-28",
+        162,
+        58,
+        54,
+        38,
+        4,
+        2
+      ],
+      [
+        "2026-08-29",
+        195,
+        64,
+        53,
+        57,
+        7,
+        1
+      ],
+      [
+        "2026-08-30",
+        182,
+        82,
+        57,
+        29,
+        5,
+        0
+      ],
+      [
+        "2026-08-31",
+        1222,
+        469,
+        165,
+        521,
+        19,
+        11
+      ],
+      [
+        "2026-09-01",
+        475,
+        170,
+        138,
+        131,
+        22,
+        3
+      ],
+      [
+        "2026-09-02",
+        587,
+        145,
+        329,
+        78,
+        1,
+        20
+      ],
+      [
+        "2026-09-03",
+        540,
+        115,
+        235,
+        154,
+        3,
+        9
+      ],
+      [
+        "2026-09-04",
+        301,
+        56,
+        107,
+        118,
+        3,
+        3
+      ],
+      [
+        "2026-09-05",
+        511,
+        173,
+        61,
+        230,
+        3,
+        2
+      ],
+      [
+        "2026-09-06",
+        196,
+        67,
+        69,
+        47,
+        2,
+        1
+      ],
+      [
+        "2026-09-07",
+        1028,
+        285,
+        171,
+        484,
+        6,
+        4
+      ],
+      [
+        "2026-09-08",
+        461,
+        138,
+        189,
+        95,
+        1,
+        8
+      ],
+      [
+        "2026-09-09",
+        508,
+        156,
+        218,
+        78,
+        4,
+        2
+      ],
+      [
+        "2026-09-10",
+        2531,
+        1057,
+        340,
+        1020,
+        25,
+        21
+      ],
+      [
+        "2026-09-11",
+        1316,
+        551,
+        314,
+        332,
+        9,
+        16
+      ],
+      [
+        "2026-09-12",
+        1050,
+        374,
+        312,
+        270,
+        2,
+        18
+      ],
+      [
+        "2026-09-13",
+        866,
+        233,
+        279,
+        303,
+        7,
+        4
+      ],
+      [
+        "2026-09-14",
+        636,
+        210,
+        237,
+        147,
+        5,
+        5
+      ],
+      [
+        "2026-09-15",
+        936,
+        290,
+        277,
+        255,
+        9,
+        7
+      ],
+      [
+        "2026-09-16",
+        951,
+        342,
+        239,
+        247,
+        18,
+        14
+      ],
+      [
+        "2026-09-17",
+        1144,
+        356,
+        519,
+        224,
+        14,
+        5
+      ],
+      [
+        "2026-09-18",
+        1451,
+        409,
+        308,
+        636,
+        11,
+        9
+      ],
+      [
+        "2026-09-19",
+        875,
+        234,
+        171,
+        420,
+        7,
+        4
+      ],
+      [
+        "2026-09-20",
+        464,
+        128,
+        195,
+        109,
+        10,
+        3
+      ],
+      [
+        "2026-09-21",
+        1050,
+        472,
+        299,
+        207,
+        8,
+        4
+      ],
+      [
+        "2026-09-22",
+        722,
+        211,
+        277,
+        198,
+        5,
+        11
+      ],
+      [
+        "2026-09-23",
+        919,
+        309,
+        277,
+        249,
+        6,
+        9
+      ],
+      [
+        "2026-09-24",
+        525,
+        221,
+        159,
+        94,
+        2,
+        2
+      ],
+      [
+        "2026-09-25",
+        566,
+        165,
+        261,
+        91,
+        0,
+        4
+      ],
+      [
+        "2026-09-26",
+        326,
+        110,
+        109,
+        82,
+        1,
+        3
+      ],
+      [
+        "2026-09-27",
+        369,
+        102,
+        180,
+        68,
+        8,
+        2
+      ],
+      [
+        "2026-09-28",
+        310,
+        101,
+        126,
+        63,
+        2,
+        4
+      ],
+      [
+        "2026-09-29",
+        470,
+        142,
+        225,
+        72,
+        3,
+        1
+      ],
+      [
+        "2026-09-30",
+        304,
+        142,
+        85,
+        50,
+        2,
+        6
+      ],
+      [
+        "2026-10-01",
+        585,
+        298,
+        141,
+        101,
+        3,
+        4
+      ],
+      [
+        "2026-10-02",
+        597,
+        244,
+        105,
+        204,
+        10,
+        4
+      ],
+      [
+        "2026-10-03",
+        242,
+        89,
+        70,
+        63,
+        0,
+        2
+      ],
+      [
+        "2026-10-04",
+        278,
+        118,
+        85,
+        59,
+        1,
+        7
+      ],
+      [
+        "2026-10-05",
+        425,
+        137,
+        146,
+        84,
+        1,
+        5
+      ],
+      [
+        "2026-10-06",
+        330,
+        106,
+        109,
+        54,
+        3,
+        9
+      ],
+      [
+        "2026-10-07",
+        259,
+        116,
+        77,
+        45,
+        5,
+        3
+      ],
+      [
+        "2026-10-08",
+        566,
+        191,
+        183,
+        149,
+        14,
+        6
+      ],
+      [
+        "2026-10-09",
+        622,
+        225,
+        190,
+        147,
+        0,
+        7
+      ],
+      [
+        "2026-10-10",
+        251,
+        90,
+        86,
+        48,
+        4,
+        1
+      ],
+      [
+        "2026-10-11",
+        285,
+        135,
+        75,
+        59,
+        2,
+        0
+      ],
+      [
+        "2026-10-12",
+        875,
+        492,
+        199,
+        90,
+        4,
+        8
+      ],
+      [
+        "2026-10-13",
+        756,
+        299,
+        218,
+        164,
+        4,
+        9
+      ],
+      [
+        "2026-10-14",
+        1016,
+        417,
+        335,
+        151,
+        18,
+        27
+      ],
+      [
+        "2026-10-15",
+        691,
+        209,
+        316,
+        88,
+        8,
+        14
+      ],
+      [
+        "2026-10-16",
+        492,
+        169,
+        179,
+        63,
+        11,
+        11
+      ],
+      [
+        "2026-10-17",
+        249,
+        74,
+        110,
+        36,
+        0,
+        1
+      ],
+      [
+        "2026-10-18",
+        210,
+        64,
+        63,
+        36,
+        0,
+        3
+      ],
+      [
+        "2026-10-19",
+        284,
+        100,
+        133,
+        34,
+        2,
+        3
+      ],
+      [
+        "2026-10-20",
+        443,
+        113,
+        169,
+        125,
+        0,
+        8
+      ],
+      [
+        "2026-10-21",
+        453,
+        210,
+        126,
+        93,
+        2,
+        2
+      ],
+      [
+        "2026-10-22",
+        467,
+        135,
+        162,
+        152,
+        3,
+        2
+      ],
+      [
+        "2026-10-23",
+        265,
+        88,
+        77,
+        89,
+        0,
+        3
+      ],
+      [
+        "2026-10-24",
+        172,
+        65,
+        57,
+        44,
+        0,
+        1
+      ],
+      [
+        "2026-10-25",
+        389,
+        60,
+        274,
+        40,
+        3,
+        0
+      ],
+      [
+        "2026-10-26",
+        523,
+        132,
+        281,
+        85,
+        5,
+        1
+      ],
+      [
+        "2026-10-27",
+        491,
+        160,
+        161,
+        150,
+        0,
+        5
+      ],
+      [
+        "2026-10-28",
+        344,
+        148,
+        108,
+        71,
+        1,
+        5
+      ],
+      [
+        "2026-10-29",
+        245,
+        79,
+        98,
+        50,
+        1,
+        3
+      ],
+      [
+        "2026-10-30",
+        318,
+        110,
+        104,
+        82,
+        0,
+        0
+      ],
+      [
+        "2026-10-31",
+        370,
+        107,
+        86,
+        163,
+        1,
+        2
+      ],
+      [
+        "2026-11-01",
+        638,
+        365,
+        74,
+        166,
+        2,
+        3
+      ],
+      [
+        "2026-11-02",
+        903,
+        317,
+        114,
+        208,
+        0,
+        2
+      ],
+      [
+        "2026-11-03",
+        743,
+        399,
+        176,
+        95,
+        3,
+        7
+      ],
+      [
+        "2026-11-04",
+        814,
+        394,
+        294,
+        89,
+        7,
+        10
+      ],
+      [
+        "2026-11-05",
+        631,
+        283,
+        206,
+        108,
+        4,
+        9
+      ],
+      [
+        "2026-11-06",
+        312,
+        147,
+        93,
+        39,
+        2,
+        9
+      ],
+      [
+        "2026-11-07",
+        483,
+        169,
+        187,
+        62,
+        3,
+        12
+      ],
+      [
+        "2026-11-08",
+        902,
+        398,
+        260,
+        127,
+        10,
+        10
+      ],
+      [
+        "2026-11-09",
+        1386,
+        640,
+        322,
+        288,
+        10,
+        17
+      ],
+      [
+        "2026-11-10",
+        1237,
+        633,
+        294,
+        206,
+        9,
+        17
+      ],
+      [
+        "2026-11-11",
+        1326,
+        628,
+        338,
+        220,
+        19,
+        6
+      ],
+      [
+        "2026-11-12",
+        2348,
+        1241,
+        333,
+        540,
+        26,
+        23
+      ],
+      [
+        "2026-11-13",
+        4846,
+        2387,
+        555,
+        1630,
+        83,
+        45
+      ],
+      [
+        "2026-11-14",
+        3014,
+        1375,
+        542,
+        773,
+        40,
+        28
+      ],
+      [
+        "2026-11-15",
+        5035,
+        2180,
+        1090,
+        1280,
+        85,
+        121
+      ],
+      [
+        "2026-11-16",
+        6406,
+        2942,
+        1373,
+        1601,
+        134,
+        79
+      ],
+      [
+        "2026-11-17",
+        8411,
+        4295,
+        1477,
+        2111,
+        90,
+        71
+      ],
+      [
+        "2026-11-18",
+        8043,
+        3553,
+        2180,
+        1657,
+        114,
+        145
+      ],
+      [
+        "2026-11-19",
+        3757,
+        1895,
+        827,
+        679,
+        59,
+        60
+      ],
+      [
+        "2026-11-20",
+        2956,
+        918,
+        1133,
+        628,
+        48,
+        69
+      ],
+      [
+        "2026-11-21",
+        1631,
+        661,
+        487,
+        363,
+        16,
+        21
+      ],
+      [
+        "2026-11-22",
+        1354,
+        515,
+        505,
+        205,
+        6,
+        14
+      ],
+      [
+        "2026-11-23",
+        1129,
+        545,
+        292,
+        180,
+        11,
+        6
+      ],
+      [
+        "2026-11-24",
+        1131,
+        358,
+        449,
+        250,
+        3,
+        12
+      ],
+      [
+        "2026-11-25",
+        1348,
+        517,
+        528,
+        221,
+        14,
+        15
+      ],
+      [
+        "2026-11-26",
+        888,
+        345,
+        338,
+        137,
+        9,
+        4
+      ],
+      [
+        "2026-11-27",
+        745,
+        275,
+        270,
+        102,
+        6,
+        9
+      ],
+      [
+        "2026-11-28",
+        429,
+        194,
+        118,
+        84,
+        4,
+        4
+      ],
+      [
+        "2026-11-29",
+        432,
+        178,
+        136,
+        69,
+        6,
+        7
+      ],
+      [
+        "2026-11-30",
+        845,
+        453,
+        230,
+        117,
+        5,
+        4
+      ],
+      [
+        "2026-12-01",
+        604,
+        280,
+        188,
+        82,
+        3,
+        4
+      ],
+      [
+        "2026-12-02",
+        984,
+        328,
+        282,
+        320,
+        6,
+        6
+      ],
+      [
+        "2026-12-03",
+        764,
+        311,
+        224,
+        178,
+        6,
+        5
+      ],
+      [
+        "2026-12-04",
+        773,
+        271,
+        247,
+        176,
+        3,
+        9
+      ],
+      [
+        "2026-12-05",
+        315,
+        127,
+        113,
+        39,
+        0,
+        2
+      ],
+      [
+        "2026-12-06",
+        333,
+        113,
+        112,
+        86,
+        6,
+        2
+      ],
+      [
+        "2026-12-07",
+        423,
+        129,
+        186,
+        83,
+        4,
+        4
+      ],
+      [
+        "2026-12-08",
+        955,
+        141,
+        731,
+        54,
+        9,
+        1
+      ],
+      [
+        "2026-12-09",
+        483,
+        116,
+        289,
+        60,
+        3,
+        6
+      ]
+    ],
+    "dailyColumns": [
+      "date",
+      "volume",
+      "negative",
+      "neutral",
+      "positive",
+      "mixed",
+      "unclear"
+    ],
+    "monthly": [
+      [
+        "2026-08",
+        {
+          "platforms": {
+            "blog": 63,
+            "bluesky": 194,
+            "facebook": 16987,
+            "forum": 81,
+            "instagram": 114,
+            "news": 2169,
+            "reddit": 940,
+            "review": 1,
+            "tumblr": 22,
+            "x": 637,
+            "youtube": 1299
+          },
+          "sentiment": {
+            "mixed": 437,
+            "negative": 9539,
+            "neutral": 5111,
+            "positive": 6169,
+            "unclear": 206
+          },
+          "stakeholders": {
+            "business": 206,
+            "civil_society": 1016,
+            "faith_based_org": 15,
+            "government": 1320,
+            "individual": 16406,
+            "media": 2496,
+            "unknown": 3
+          },
+          "topics": {
+            "ai_infrastructure": 2606,
+            "energy": 1244,
+            "environment": 5630,
+            "foreign_policy": 2162,
+            "governance": 6906,
+            "implementation": 425,
+            "indigenous_rights": 2456,
+            "investment": 4741,
+            "jobs": 2113,
+            "other": 5196,
+            "security": 2381,
+            "semiconductors": 3675,
+            "sovereignty": 2554,
+            "trade": 1926,
+            "water": 2488
+          },
+          "volume": 22507
+        }
+      ],
+      [
+        "2026-09",
+        {
+          "platforms": {
+            "blog": 55,
+            "blogs": 24,
+            "bluesky": 299,
+            "facebook": 11829,
+            "forum": 79,
+            "instagram": 118,
+            "news": 4041,
+            "reddit": 2552,
+            "review": 11,
+            "tumblr": 24,
+            "x": 2446,
+            "youtube": 910
+          },
+          "sentiment": {
+            "mixed": 199,
+            "negative": 7464,
+            "neutral": 6706,
+            "positive": 6552,
+            "unclear": 204
+          },
+          "stakeholders": {
+            "business": 444,
+            "civil_society": 1241,
+            "faith_based_org": 51,
+            "government": 1194,
+            "individual": 14692,
+            "media": 3497,
+            "unknown": 6
+          },
+          "topics": {
+            "ai_infrastructure": 3685,
+            "energy": 874,
+            "environment": 2869,
+            "foreign_policy": 3048,
+            "governance": 6048,
+            "implementation": 306,
+            "indigenous_rights": 1712,
+            "investment": 4250,
+            "jobs": 1586,
+            "other": 6197,
+            "security": 3340,
+            "semiconductors": 4511,
+            "sovereignty": 2535,
+            "trade": 2393,
+            "water": 1034
+          },
+          "volume": 22388
+        }
+      ],
+      [
+        "2026-10",
+        {
+          "platforms": {
+            "blog": 40,
+            "blogs": 42,
+            "bluesky": 133,
+            "facebook": 5815,
+            "forum": 57,
+            "instagram": 94,
+            "news": 2653,
+            "reddit": 1623,
+            "review": 2,
+            "tumblr": 12,
+            "x": 2495,
+            "youtube": 527
+          },
+          "sentiment": {
+            "mixed": 106,
+            "negative": 4980,
+            "neutral": 4523,
+            "positive": 2819,
+            "unclear": 156
+          },
+          "stakeholders": {
+            "business": 164,
+            "civil_society": 621,
+            "faith_based_org": 23,
+            "government": 734,
+            "individual": 8259,
+            "media": 2775,
+            "unknown": 8
+          },
+          "topics": {
+            "ai_infrastructure": 2248,
+            "energy": 491,
+            "environment": 2113,
+            "foreign_policy": 2327,
+            "governance": 3940,
+            "implementation": 285,
+            "indigenous_rights": 931,
+            "investment": 1980,
+            "jobs": 660,
+            "other": 3548,
+            "security": 1606,
+            "semiconductors": 2084,
+            "sovereignty": 1291,
+            "trade": 1419,
+            "water": 1880
+          },
+          "volume": 13493
+        }
+      ],
+      [
+        "2026-11",
+        {
+          "platforms": {
+            "blog": 345,
+            "blogs": 60,
+            "bluesky": 847,
+            "facebook": 32376,
+            "forum": 97,
+            "instagram": 393,
+            "news": 6182,
+            "reddit": 12637,
+            "review": 10,
+            "tumblr": 235,
+            "x": 8280,
+            "youtube": 2661
+          },
+          "sentiment": {
+            "mixed": 828,
+            "negative": 29200,
+            "neutral": 15221,
+            "positive": 14235,
+            "unclear": 839
+          },
+          "stakeholders": {
+            "business": 217,
+            "civil_society": 4989,
+            "faith_based_org": 198,
+            "government": 1659,
+            "individual": 46400,
+            "media": 6797,
+            "unknown": 63
+          },
+          "topics": {
+            "ai_infrastructure": 5675,
+            "energy": 2427,
+            "environment": 9628,
+            "foreign_policy": 8370,
+            "governance": 17990,
+            "implementation": 2325,
+            "indigenous_rights": 7855,
+            "investment": 8282,
+            "jobs": 4588,
+            "other": 19235,
+            "security": 7998,
+            "semiconductors": 6835,
+            "sovereignty": 10527,
+            "trade": 4581,
+            "water": 3591
+          },
+          "volume": 64123
+        }
+      ],
+      [
+        "2026-12",
+        {
+          "platforms": {
+            "blog": 64,
+            "blogs": 58,
+            "bluesky": 92,
+            "facebook": 1448,
+            "forum": 14,
+            "instagram": 25,
+            "news": 1711,
+            "reddit": 646,
+            "review": 4,
+            "tumblr": 10,
+            "x": 1426,
+            "youtube": 136
+          },
+          "sentiment": {
+            "mixed": 40,
+            "negative": 1816,
+            "neutral": 2372,
+            "positive": 1078,
+            "unclear": 39
+          },
+          "stakeholders": {
+            "business": 51,
+            "civil_society": 146,
+            "government": 240,
+            "individual": 3058,
+            "media": 1843,
+            "unknown": 7
+          },
+          "topics": {
+            "ai_infrastructure": 1366,
+            "energy": 135,
+            "environment": 409,
+            "foreign_policy": 1256,
+            "governance": 1217,
+            "implementation": 149,
+            "indigenous_rights": 309,
+            "investment": 929,
+            "jobs": 194,
+            "other": 1631,
+            "security": 694,
+            "semiconductors": 1486,
+            "sovereignty": 469,
+            "trade": 675,
+            "water": 148
+          },
+          "volume": 5634
+        }
+      ]
+    ]
+  },
+  "stakeholderTypes": {
+    "business": {
+      "count": 1155,
+      "share": 0.009168
+    },
+    "civil_society": {
+      "count": 8403,
+      "share": 0.066703
+    },
+    "faith_based_org": {
+      "count": 306,
+      "share": 0.002429
+    },
+    "government": {
+      "count": 5466,
+      "share": 0.043389
+    },
+    "individual": {
+      "count": 92707,
+      "share": 0.735904
+    },
+    "media": {
+      "count": 17851,
+      "share": 0.1417
+    },
+    "unknown": {
+      "count": 89,
+      "share": 0.000706
+    }
+  },
+  "topicSentiment": {
+    "ai_infrastructure": {
+      "mixed": 201,
+      "negative": 3780,
+      "neutral": 8120,
+      "positive": 4038,
+      "unclear": 37
+    },
+    "energy": {
+      "mixed": 172,
+      "negative": 2179,
+      "neutral": 1717,
+      "positive": 1393,
+      "unclear": 20
+    },
+    "environment": {
+      "mixed": 641,
+      "negative": 17123,
+      "neutral": 2237,
+      "positive": 1978,
+      "unclear": 38
+    },
+    "foreign_policy": {
+      "mixed": 106,
+      "negative": 5059,
+      "neutral": 8927,
+      "positive": 3339,
+      "unclear": 108
+    },
+    "governance": {
+      "mixed": 737,
+      "negative": 19242,
+      "neutral": 12165,
+      "positive": 5656,
+      "unclear": 352
+    },
+    "implementation": {
+      "mixed": 109,
+      "negative": 940,
+      "neutral": 2041,
+      "positive": 496,
+      "unclear": 25
+    },
+    "indigenous_rights": {
+      "mixed": 397,
+      "negative": 11336,
+      "neutral": 1623,
+      "positive": 905,
+      "unclear": 36
+    },
+    "investment": {
+      "mixed": 432,
+      "negative": 2260,
+      "neutral": 5842,
+      "positive": 12325,
+      "unclear": 77
+    },
+    "jobs": {
+      "mixed": 464,
+      "negative": 2334,
+      "neutral": 1230,
+      "positive": 5556,
+      "unclear": 23
+    },
+    "other": {
+      "mixed": 284,
+      "negative": 17871,
+      "neutral": 9427,
+      "positive": 8788,
+      "unclear": 945
+    },
+    "security": {
+      "mixed": 126,
+      "negative": 6181,
+      "neutral": 6043,
+      "positive": 3984,
+      "unclear": 72
+    },
+    "semiconductors": {
+      "mixed": 281,
+      "negative": 1811,
+      "neutral": 8240,
+      "positive": 8855,
+      "unclear": 28
+    },
+    "sovereignty": {
+      "mixed": 191,
+      "negative": 12888,
+      "neutral": 1918,
+      "positive": 3011,
+      "unclear": 51
+    },
+    "trade": {
+      "mixed": 123,
+      "negative": 1839,
+      "neutral": 4701,
+      "positive": 4584,
+      "unclear": 26
+    },
+    "water": {
+      "mixed": 250,
+      "negative": 6284,
+      "neutral": 1641,
+      "positive": 1398,
+      "unclear": 17
+    }
+  },
+  "topicShares": {
+    "ai_infrastructure": {
+      "count": 16176,
+      "share": 0.128404
+    },
+    "energy": {
+      "count": 5481,
+      "share": 0.043508
+    },
+    "environment": {
+      "count": 22017,
+      "share": 0.17477
+    },
+    "foreign_policy": {
+      "count": 17539,
+      "share": 0.139224
+    },
+    "governance": {
+      "count": 38152,
+      "share": 0.302849
+    },
+    "implementation": {
+      "count": 3611,
+      "share": 0.028664
+    },
+    "indigenous_rights": {
+      "count": 14297,
+      "share": 0.113489
+    },
+    "investment": {
+      "count": 20936,
+      "share": 0.166189
+    },
+    "jobs": {
+      "count": 9607,
+      "share": 0.07626
+    },
+    "other": {
+      "count": 37315,
+      "share": 0.296205
+    },
+    "security": {
+      "count": 16406,
+      "share": 0.13023
+    },
+    "semiconductors": {
+      "count": 19215,
+      "share": 0.152528
+    },
+    "sovereignty": {
+      "count": 18059,
+      "share": 0.143352
+    },
+    "trade": {
+      "count": 11273,
+      "share": 0.089485
+    },
+    "water": {
+      "count": 9590,
+      "share": 0.076125
+    }
+  },
+  "window": {
+    "end": "2026-12-09",
+    "start": "2025-12-12"
+  }
+}
