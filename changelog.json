@@ -13,6 +13,16 @@
   "history_before_this_log": "Changes before 7 August 2026 are recorded in Appendix H of the assessment (change logs v2.1 through v2.14, in the full report and the PDF) and in the public repository history.",
   "entries": [
     {
+      "date": "2026-12-10",
+      "type": "correction",
+      "title": "Automated remediation corrects 2 recorded findings",
+      "site_version": "2.11",
+      "assessment_version": "3.44",
+      "commits": [],
+      "summary": "The remediation lane corrected 2 recorded findings; each correction was agreed by an independent OpenAI review. Findings corrected: IFJ and NUJP advocacy releases are classified as Tier 3 journalism; The sixteen gates and their evidence notes (gates-sixteen).",
+      "supersedes": "id: 'T3-249'; id: 'T3-252'; \"T3-249\",\"T3-252\"; visit, setting no new date'],; 'Foxconn a prospect; ~30 letters'; visit, setting no new date |; “Foxconn named as a prospect; ~30 unnamed letters of interest |”"
+    },
+    {
       "date": "2026-12-09",
       "type": "update",
       "title": "Press-freedom organisations report journalists among those detained at the 15 November protest; a first House hearing on the Pax Silica bill is reported for 15 December",
