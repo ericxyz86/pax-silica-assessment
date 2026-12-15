@@ -15,6 +15,16 @@
     {
       "date": "2026-12-15",
       "type": "correction",
+      "title": "Automated remediation corrects 2 recorded findings",
+      "site_version": "2.14",
+      "assessment_version": "3.47",
+      "commits": [],
+      "summary": "The remediation lane corrected 2 recorded findings; each correction was agreed by an independent OpenAI review; corrections that change a confidence level, scenario weight, claim verdict, precondition or risk rating were also agreed by a separate Claude review. Findings corrected: Overlapping scenarios are presented as a probability distribution; Fabrication is ruled out across undefined future horizons.",
+      "supersedes": "“Each headline figure should be read with an uncertainty band of roughly ±10 percentage points; the figures sum to 100% at their midpoints.”; (~35%) — **most likely single outcome**; assessed likelihoods; Math.max(0, scen.p - 10) + '–' + Math.min(100, scen.p + 10) + '%',; likely single outcome.; probability band of roughly ±10 points,; “~35%, the most likely single outcome. Scenario C: delayed or stalled, ~30%.”; “is why this report treats front-end fabrication at New Clark City as unrealistic within any relevant horizon, and treats **advanced packaging** as the credible upgrade path.”; “**Any Philippine expectation of front-end wafer fabrication is unrealistic.**”; fabs are not realistic"
+    },
+    {
+      "date": "2026-12-15",
+      "type": "correction",
       "title": "The House’s own calendar schedules the first committee meeting on the Pax Silica bill and three inquiry resolutions for 15 December",
       "site_version": "2.13",
       "assessment_version": "3.46",
