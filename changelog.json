@@ -13,6 +13,25 @@
   "history_before_this_log": "Changes before 7 August 2026 are recorded in Appendix H of the assessment (change logs v2.1 through v2.14, in the full report and the PDF) and in the public repository history.",
   "entries": [
     {
+      "date": "2026-12-15",
+      "type": "correction",
+      "title": "The House’s own calendar schedules the first committee meeting on the Pax Silica bill and three inquiry resolutions for 15 December",
+      "site_version": "2.13",
+      "assessment_version": "3.46",
+      "commits": [],
+      "summary": "v3.43 recorded the 15 December hearing of House Bill 11758 only as a reported announcement, saying no committee notice, House calendar entry or other official schedule had been located. The House’s weekly calendar of committee meetings for 14–20 December 2026, read directly on the morning of 15 December before the listed time, lists a joint meeting of the Committees on Economic Affairs and on Trade and Industry at 9:00 a.m. on Tuesday 15 December in Speaker Belmonte Hall, with House Bill 11758 and House Resolutions 1128, 1227 and 1247 on its agenda. The calendar states that “Confirmation of Meetings shall be done through sending of Notices of Meetings to Committee Members by their respective Committee secretariat staff.”; no such notice was inspected. The date is therefore an officially scheduled committee meeting, not only a reported announcement; the listing does not establish that the meeting was held, that any measure was heard or acted on, or that an inquiry was opened. Corrected in the definitions section, with the calendar added to the timeline, the stakeholder section, the stakeholder map’s notes for the three resolutions’ authors and the source register. No Key Judgment, confidence level, scenario weight, precondition, red line, claim-checker verdict or stakeholder position moves.",
+      "supersedes": "“No committee notice or other official schedule was located, so the date is a reported announcement, not a verified schedule, and whether the hearing takes place is not established.”; “No committee notice, House calendar entry or other official schedule was located, so 15 December is a reported announcement, not a verified schedule, and whether the hearing takes place is not established. No hearing of the bill had been located as of this update.”"
+    },
+    {
+      "date": "2026-12-15",
+      "type": "update",
+      "title": "BCDA’s new president says the ₱30-per-square-metre assistance “should be updated”",
+      "site_version": "2.13",
+      "assessment_version": "3.46",
+      "commits": [],
+      "summary": "The Philippine Daily Inquirer reported on 15 December 2026 that BCDA President and CEO Ariel Nepomuceno said the agency would look into the ₱30-per-square-metre financial assistance offered to residents occupying portions of New Clark City, which in the paper’s paraphrase he described as financial support for residents who had cultivated the land, not payment for land ownership. It quotes him: “It should be updated,” and “In today’s context, we have to review if it’s appropriate,” and also “There is time to really do real consultation with the IPs (indigenous peoples).” These are his statements to one newspaper, not a BCDA decision: no revised rate, consultation process or timetable is established. Added to the environmental and social section, the timeline, the stakeholder map’s BCDA note and the source register. The article’s background recap of relocation timing and a 100-hectare site is not relied on. No Key Judgment, confidence level, scenario weight, precondition, red line, claim-checker verdict or stakeholder position moves."
+    },
+    {
       "date": "2026-12-12",
       "type": "correction",
       "title": "Automated remediation corrects 1 recorded finding",

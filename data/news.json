@@ -2,6 +2,13 @@
   "note": "Items appear here only after verification against primary sources (the adversarial gate). Newest first. The generator renders at most 10 in a carousel.",
   "items": [
     {
+      "title": "New BCDA chief signals review of Pax Silica safeguards",
+      "source": "Philippine Daily Inquirer",
+      "date": "2026-12-15",
+      "url": "https://business.inquirer.net/626515/new-bcda-chief-signals-review-of-pax-silica-safeguards",
+      "image": ""
+    },
+    {
       "title": "BCDA’s new chief breaks silence on Pax Silica: ‘No movement’ yet",
       "source": "Manila Bulletin",
       "date": "2026-12-07",
@@ -62,13 +69,6 @@
       "source": "The Philippine Star",
       "date": "2026-11-25",
       "url": "https://www.philstar.com/headlines/2026/11/25/2572561/bcda-commits-no-pax-silica-evictions-until-funds-rights-secured",
-      "image": ""
-    },
-    {
-      "title": "Women’s groups oppose Pax Silica, cite risks to jobs, land and safety",
-      "source": "Palawan News",
-      "date": "2026-11-25",
-      "url": "https://palawan-news.com/womens-groups-oppose-pax-silica-cite-risks-to-jobs-land-and-safety/",
       "image": ""
     }
   ]
