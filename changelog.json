@@ -13,6 +13,15 @@
   "history_before_this_log": "Changes before 7 August 2026 are recorded in Appendix H of the assessment (change logs v2.1 through v2.14, in the full report and the PDF) and in the public repository history.",
   "entries": [
     {
+      "date": "2026-12-16",
+      "type": "update",
+      "title": "The joint House committees hold the first hearing on House Bill 11758; the DTI backs it with amendments, and its authors propose dropping references to Pax Silica",
+      "site_version": "2.15",
+      "assessment_version": "3.48",
+      "commits": [],
+      "summary": "Contemporaneous reports say the House Committees on Economic Affairs and on Trade and Industry held their first hearing on House Bill 11758 on 15 December, and the published description of the House’s own livestream of the meeting lists the bill and House Resolutions 1128, 1227 and 1247 as its agenda; this review read that description and metadata, not the recording. As ABS-CBN News and BusinessWorld report it: the bill’s authors pushed to remove all references to Pax Silica from the measure, saying the two were separate initiatives; Rep. Antonio Tinio said the zone and the parcel BCDA offered share “the exact coordinates” (his statement, not verified); Trade Undersecretary Ceferino Rodolfo backed the bill, said neither the DTI nor the BOI was involved in drafting it, and proposed amendments including “excluding hyperscale data centers as registrable activities” and removing references to the Pax Silica partnership; and, in an exchange ABS-CBN introduces in connection with BCDA’s Coordination Office offer, he said that to operationalize “it would have to be a joint venture agreement”, of which there is none yet; which contractual layer he meant is not established. No committee report, vote, adopted amendment, substitute bill or action on any resolution is established. The site’s earlier statements that no hearing of the bill had been located are superseded for current status; they were accurate when made. Added to the definitions, timeline, governance and stakeholder sections, the stakeholder map’s notes for the DTI, the Tarlac local governments and the three resolutions’ authors, the claim-checker note on data centres (verdict unchanged: partial) and the source register. The stakeholder map’s DTI note now names what was unconfirmed: “no DTI confirmation located” reads “no DTI confirmation of that reported leadership role was located”. No Key Judgment, confidence level, scenario weight, precondition, red line, claim-checker verdict or stakeholder position moves."
+    },
+    {
       "date": "2026-12-15",
       "type": "correction",
       "title": "Automated remediation corrects 2 recorded findings",

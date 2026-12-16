@@ -2,6 +2,20 @@
   "note": "Items appear here only after verification against primary sources (the adversarial gate). Newest first. The generator renders at most 10 in a carousel.",
   "items": [
     {
+      "title": "DTI backs proposed advanced industries zone in Tarlac",
+      "source": "BusinessWorld",
+      "date": "2026-12-15",
+      "url": "https://bworldonline.com/the-nation/2026/12/15/801400/dti-backs-proposed-advanced-industries-zone-in-tarlac/",
+      "image": ""
+    },
+    {
+      "title": "Lawmakers clash over proposed New Clark City zone, links to Pax Silica",
+      "source": "ABS-CBN News",
+      "date": "2026-12-15",
+      "url": "https://www.abs-cbn.com/news/nation/2026/12/15/lawmakers-clash-over-proposed-new-clark-city-zone-links-to-pax-silica-1804",
+      "image": ""
+    },
+    {
       "title": "New BCDA chief signals review of Pax Silica safeguards",
       "source": "Philippine Daily Inquirer",
       "date": "2026-12-15",
@@ -55,20 +69,6 @@
       "source": "Bilyonaryo News Channel",
       "date": "2026-11-30",
       "url": "https://bnc.bilyonaryo.com/capas-takes-bcda-to-court-over-pax-silica-all-we-want-is-to-be-heard/business/",
-      "image": ""
-    },
-    {
-      "title": "Taiwanese firms waiting to see US commitment before betting on Pax Silica",
-      "source": "The Philippine Star",
-      "date": "2026-11-26",
-      "url": "https://www.philstar.com/headlines/2026/11/26/2572593/taiwanese-firms-waiting-see-us-commitment-betting-pax-silica",
-      "image": ""
-    },
-    {
-      "title": "BCDA commits to no Pax Silica evictions until funds, rights secured",
-      "source": "The Philippine Star",
-      "date": "2026-11-25",
-      "url": "https://www.philstar.com/headlines/2026/11/25/2572561/bcda-commits-no-pax-silica-evictions-until-funds-rights-secured",
       "image": ""
     }
   ]
