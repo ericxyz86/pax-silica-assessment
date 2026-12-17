@@ -2,6 +2,20 @@
   "note": "Items appear here only after verification against primary sources (the adversarial gate). Newest first. The generator renders at most 10 in a carousel.",
   "items": [
     {
+      "title": "For Aeta elder, Pax Silica brings familiar fears",
+      "source": "Rappler",
+      "date": "2026-12-16",
+      "url": "https://www.rappler.com/business/aeta-elder-nelson-de-guzman-pax-silica-bill/",
+      "image": ""
+    },
+    {
+      "title": "Environmental groups urge House to reject Advanced Industries Development Act",
+      "source": "BusinessWorld",
+      "date": "2026-12-16",
+      "url": "https://bworldonline.com/the-nation/2026/12/16/801559/environmental-groups-urge-house-to-reject-advanced-industries-development-act/",
+      "image": ""
+    },
+    {
       "title": "DTI backs proposed advanced industries zone in Tarlac",
       "source": "BusinessWorld",
       "date": "2026-12-15",
@@ -55,20 +69,6 @@
       "source": "Manila Bulletin",
       "date": "2026-12-02",
       "url": "https://mb.com.ph/2026/12/02/muntinlupa-anti-pax-silica-protesters-seek-dismissal-of-remaining-charges",
-      "image": ""
-    },
-    {
-      "title": "US to treat Philippine law ‘sacrosanct’ in Pax Silica plan",
-      "source": "Manila Standard",
-      "date": "2026-12-01",
-      "url": "https://manilastandard.net/business/314825495/us-to-treat-philippine-law-sacrosanct-in-pax-silica-plan.html",
-      "image": ""
-    },
-    {
-      "title": "Capas takes BCDA to court over Pax Silica: All we want is to be heard",
-      "source": "Bilyonaryo News Channel",
-      "date": "2026-11-30",
-      "url": "https://bnc.bilyonaryo.com/capas-takes-bcda-to-court-over-pax-silica-all-we-want-is-to-be-heard/business/",
       "image": ""
     }
   ]
