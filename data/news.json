@@ -2,6 +2,13 @@
   "note": "Items appear here only after verification against primary sources (the adversarial gate). Newest first. The generator renders at most 10 in a carousel.",
   "items": [
     {
+      "title": "US State Department official behind Pax Silica to step down Jan. 5",
+      "source": "The Philippine Star",
+      "date": "2026-12-18",
+      "url": "https://www.philstar.com/headlines/2026/12/18/2577662/us-state-department-official-behind-pax-silica-step-down-jan-5",
+      "image": ""
+    },
+    {
       "title": "For Aeta elder, Pax Silica brings familiar fears",
       "source": "Rappler",
       "date": "2026-12-16",
@@ -62,13 +69,6 @@
       "source": "BusinessWorld",
       "date": "2026-12-03",
       "url": "https://bworldonline.com/the-nation/2026/12/03/798614/sws-most-filipinos-expect-pax-silica-to-bring-more-harm",
-      "image": ""
-    },
-    {
-      "title": "Muntinlupa anti-Pax Silica protesters seek dismissal of remaining charges",
-      "source": "Manila Bulletin",
-      "date": "2026-12-02",
-      "url": "https://mb.com.ph/2026/12/02/muntinlupa-anti-pax-silica-protesters-seek-dismissal-of-remaining-charges",
       "image": ""
     }
   ]
