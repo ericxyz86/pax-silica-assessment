@@ -13,6 +13,15 @@
   "history_before_this_log": "Changes before 7 August 2026 are recorded in Appendix H of the assessment (change logs v2.1 through v2.14, in the full report and the PDF) and in the public repository history.",
   "entries": [
     {
+      "date": "2026-12-19",
+      "type": "update",
+      "title": "Under Secretary Helberg announces that he will step down on 5 January 2027; no judgment moves",
+      "site_version": "2.19",
+      "assessment_version": "3.52",
+      "commits": [],
+      "summary": "Under Secretary for Economic Affairs Jacob Helberg, whose office coordinates Pax Silica, announced on 17 December (US time), in a post on the official @UnderSecE account on X, that he will step down on 5 January 2027 “to spend more time with my family”, adding “Of all that we have accomplished, I am proudest of Pax Silica.” The post does not mention the Philippines, the proposed zone or a successor. ABC News, whose report is headlined ‘First to ABC’, says he plans to leave in early January 2027; Philstar reported on 18 December that the State Department had not named a replacement. No signed Philippine zone framework has been located. The announcement does not by itself establish a change to the US position on the zone, its timetable or the initiative’s continuity; no Key Judgment, confidence level, scenario weight, precondition, red line or stakeholder stance moves. The timeline, the section on Pax Silica’s structure, the United States stakeholder note and the scenario timing passage record it; the source register adds the post, Philstar and ABC News."
+    },
+    {
       "date": "2026-12-18",
       "type": "correction",
       "title": "Automated remediation corrects 1 recorded finding",
