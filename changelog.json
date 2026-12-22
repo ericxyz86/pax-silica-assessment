@@ -13,6 +13,16 @@
   "history_before_this_log": "Changes before 7 August 2026 are recorded in Appendix H of the assessment (change logs v2.1 through v2.14, in the full report and the PDF) and in the public repository history.",
   "entries": [
     {
+      "date": "2026-12-22",
+      "type": "correction",
+      "title": "Automated remediation corrects 2 recorded findings",
+      "site_version": "2.20",
+      "assessment_version": "3.53",
+      "commits": [],
+      "summary": "The remediation lane corrected 2 recorded findings; each correction was agreed by an independent OpenAI review. Findings corrected: HRW’s organisational report is classified as independent journalism; Bounded verification is presented as universal proof of fabrication and non-use.",
+      "supersedes": "“Its most specific-sounding details proved **fabricated**:”; drop\" have no basis in any source.; ; **that name is the deck's invention** — no official or analyst uses it — but the policy it describes"
+    },
+    {
       "date": "2026-12-19",
       "type": "update",
       "title": "Under Secretary Helberg announces that he will step down on 5 January 2027; no judgment moves",
