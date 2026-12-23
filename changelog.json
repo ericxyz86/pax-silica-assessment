@@ -13,6 +13,16 @@
   "history_before_this_log": "Changes before 7 August 2026 are recorded in Appendix H of the assessment (change logs v2.1 through v2.14, in the full report and the PDF) and in the public repository history.",
   "entries": [
     {
+      "date": "2026-12-24",
+      "type": "correction",
+      "title": "Automated remediation corrects 1 recorded finding",
+      "site_version": "2.21",
+      "assessment_version": "3.54",
+      "commits": [],
+      "summary": "The remediation lane corrected 1 recorded finding; each correction was agreed by an independent OpenAI review. Findings corrected: Detailed federal funding terms lack their supporting public source route.",
+      "supersedes": "\"T1-88\",\"T1-94\",\"T1-102\""
+    },
+    {
       "date": "2026-12-22",
       "type": "correction",
       "title": "Automated remediation corrects 2 recorded findings",
