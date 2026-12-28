@@ -13,6 +13,16 @@
   "history_before_this_log": "Changes before 7 August 2026 are recorded in Appendix H of the assessment (change logs v2.1 through v2.14, in the full report and the PDF) and in the public repository history.",
   "entries": [
     {
+      "date": "2026-12-28",
+      "type": "correction",
+      "title": "Published Subic–Clark gas proposals are added and an overbroad absence claim is corrected; no judgment moves",
+      "site_version": "2.22",
+      "assessment_version": "3.55",
+      "commits": [],
+      "summary": "The power exhibit said the LNG option’s gas would reach the plant by an inland delivery route that no published document specifies. That was too broad. Three published items describe proposed gas infrastructure in the corridor: a memorandum signed on 14 October 2026 by the Bases Conversion and Development Authority (BCDA) and AG&P Group to assess LNG supply from Subic to a proposed power plant at New Clark City (reported by the Philippine News Agency on 28 October); two memoranda between I Squared Capital and the BCDA on a proposed Subic–Clark fuel pipeline and a potential LNG-to-power project in Subic Bay (reported on 19 October); and a “Subic Clark Natural Gas Ecosystem” concept on the Luzon Economic Corridor portal, listed at US$4–6 billion with an LNG terminal, about 100 km of gas pipelines and 1.2–2.4 GW of gas-fired generation. None specifies an engineered gas-pipeline alignment, project-specific financing, signed gas-project offtake or a commitment to build the DFC-scoped supply chain, and whether any describes the DFC-funded study’s plant has not been established. These sources report no feasibility-study funding for the proposals they describe, so Key Judgment 8 stands; no confidence level, scenario weight, precondition, red line or stakeholder stance moves. The power exhibit, the technical-feasibility section and the timeline record the change; the source register adds the listing and both reports.",
+      "supersedes": "so the gas must land at a coastal terminal and reach the plant by an inland delivery route that no published document specifies."
+    },
+    {
       "date": "2026-12-24",
       "type": "correction",
       "title": "Automated remediation corrects 1 recorded finding",
