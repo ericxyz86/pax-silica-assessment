@@ -13,6 +13,16 @@
   "history_before_this_log": "Changes before 7 August 2026 are recorded in Appendix H of the assessment (change logs v2.1 through v2.14, in the full report and the PDF) and in the public repository history.",
   "entries": [
     {
+      "date": "2026-12-31",
+      "type": "correction",
+      "title": "Automated remediation corrects 2 recorded findings",
+      "site_version": "2.24",
+      "assessment_version": "3.57",
+      "commits": [],
+      "summary": "The remediation lane corrected 2 recorded findings; each correction was agreed by an independent OpenAI review; corrections that change a confidence level, scenario weight, claim verdict, precondition or risk rating were also agreed by a separate Claude review. Findings corrected: The geopolitical section routes its exclusivity and dual-participation claims to unrelated sources; BCDA budget deferral and no FY2027 allocation (fy2027-budget).",
+      "supersedes": "[\"T1-03\",\"T3-01\",\"T3-02\",\"T1-18\",\"A-10\"]; \"T3-261\",\"T3-262\",\"T3-263\"]"
+    },
+    {
       "date": "2026-12-29",
       "type": "correction",
       "title": "Automated remediation corrects 1 recorded finding",
