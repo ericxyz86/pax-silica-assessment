@@ -13,6 +13,16 @@
   "history_before_this_log": "Changes before 7 August 2026 are recorded in Appendix H of the assessment (change logs v2.1 through v2.14, in the full report and the PDF) and in the public repository history.",
   "entries": [
     {
+      "date": "2027-01-01",
+      "type": "correction",
+      "title": "Automated remediation corrects 2 recorded findings",
+      "site_version": "2.25",
+      "assessment_version": "3.58",
+      "commits": [],
+      "summary": "The remediation lane corrected 2 recorded findings; each correction was agreed by an independent OpenAI review; corrections that change a confidence level, scenario weight, claim verdict, precondition or risk rating were also agreed by a separate Claude review. Findings corrected: November 2026 signing-target wording (signing-target-november); Communities told to leave 'by December' (relocation-by-december).",
+      "supersedes": "confirmed.; confirmed; oct, not confirmed; confirmed.'"
+    },
+    {
       "date": "2026-12-31",
       "type": "correction",
       "title": "Automated remediation corrects 2 recorded findings",
