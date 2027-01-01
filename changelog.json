@@ -13,6 +13,16 @@
   "history_before_this_log": "Changes before 7 August 2026 are recorded in Appendix H of the assessment (change logs v2.1 through v2.14, in the full report and the PDF) and in the public repository history.",
   "entries": [
     {
+      "date": "2027-01-02",
+      "type": "correction",
+      "title": "Automated remediation corrects 3 recorded findings",
+      "site_version": "2.26",
+      "assessment_version": "3.59",
+      "commits": [],
+      "summary": "The remediation lane corrected 3 recorded findings; each correction was agreed by an independent OpenAI review. Findings corrected: The power exhibit turns a generation preference into a settled approval refusal; The homepage still presents BCDA's end-of-2026 signing window as current; The §14.1 instrument table labels the framework agreement with a lapsed expectation.",
+      "supersedes": "“standing: the department that would have to approve grid connection has said publicly that it will not approve it at scale.</p>”; “department that would have to approve grid connection has said publicly that it will not approve it at scale, and that the project will need to build its own power system.”; “countdown to the framework signature window”; bcda’s expected window, before the end of; line-height:1.15;margin-bottom:8px\">before end-2026</div>; bcda’s expected signing window (13 oct reply);; “BCDA&rsquo;s expected signing window, before the end of 2026,”"
+    },
+    {
       "date": "2027-01-01",
       "type": "correction",
       "title": "Automated remediation corrects 2 recorded findings",
